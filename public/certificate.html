@@ -1,0 +1,76 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificado</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="certificate-page">
+    <div class="print-toolbar">
+      <button id="flipButton" class="ghost" type="button">Virar certificado</button>
+      <button class="button" onclick="window.print()">Imprimir / Salvar em PDF</button>
+    </div>
+
+    <p class="flip-hint">Clique no certificado para virar e ver o conteúdo programático.</p>
+
+    <div class="certificate-viewer">
+      <main id="certificate" class="certificate-document" tabindex="0" role="button" aria-label="Virar certificado">
+        <section class="certificate-sheet certificate-front">
+          <img src="/assets/logo.png" alt="Logo JOIA" class="certificate-logo" />
+          <p class="eyebrow">Certificado</p>
+          <h1 id="certificateTitle">Carregando...</h1>
+          <p class="certificate-copy">
+            Certificamos que
+            <strong id="studentName"></strong>
+            concluiu a capacitação com aproveitamento.
+          </p>
+
+          <p class="certificate-hours">
+            Carga horária total: <strong id="frontTotalHours"></strong>
+          </p>
+
+          <p id="issueLine" class="issue-line"></p>
+
+          <div class="signature-block">
+            <img src="/assets/signature.png" alt="Assinatura" class="signature-image" />
+            <strong id="signerName"></strong>
+            <span>Responsável</span>
+          </div>
+
+          <small id="verificationCode" class="verification-code"></small>
+        </section>
+
+        <section class="certificate-sheet certificate-back">
+          <div class="back-header">
+            <img src="/assets/logo.png" alt="Logo JOIA" class="back-logo" />
+            <div>
+              <p class="eyebrow">Conteúdo programático</p>
+              <h2 id="backCertificateTitle">Carregando...</h2>
+              <p>Participante: <strong id="backStudentName"></strong></p>
+            </div>
+          </div>
+
+          <section class="syllabus">
+            <div class="syllabus-title-row">
+              <strong>Aula / conteúdo ministrado</strong>
+              <strong>Duração</strong>
+            </div>
+            <div id="items"></div>
+            <div class="syllabus-total">
+              <strong>Total</strong>
+              <strong id="totalHours"></strong>
+            </div>
+          </section>
+
+          <p class="back-note">
+            Este verso detalha as aulas ministradas e a respectiva carga horária do certificado.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- CERTIFICATE_DATA -->
+    <script src="/certificate.js"></script>
+  </body>
+</html>

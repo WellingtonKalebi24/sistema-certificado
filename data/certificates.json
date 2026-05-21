@@ -1,0 +1,56 @@
+[
+  {
+    "id": "b78a13b7-f57c-48b3-b65a-360671547117",
+    "publicCode": "13b488f05929",
+    "studentName": "Caio Yamanaka Segatto",
+    "certificateTitle": "Banco De Dados",
+    "issueDate": "2026-05-21",
+    "location": "São Paulo",
+    "signerName": "Wellington Kalebi Da Silva Joia",
+    "items": [
+      {
+        "title": "Introdução ao SQL e Banco de Dados",
+        "duration": 2
+      },
+      {
+        "title": "Tipos de Dados",
+        "duration": 1
+      },
+      {
+        "title": "Estrutura de Banco de Dados",
+        "duration": 2
+      },
+      {
+        "title": "Tabelas, PK e FK",
+        "duration": 1
+      },
+      {
+        "title": "Modelagem de Dados e Relacionamentos",
+        "duration": 1
+      },
+      {
+        "title": "DDL",
+        "duration": 4
+      },
+      {
+        "title": "DML",
+        "duration": 2
+      },
+      {
+        "title": "DQL",
+        "duration": 4
+      },
+      {
+        "title": "Casos Reais / Projeto Prático",
+        "duration": 1
+      },
+      {
+        "title": "DTL e DCL",
+        "duration": 2
+      }
+    ],
+    "totalHours": 20,
+    "createdAt": "2026-05-21T15:17:51.128Z",
+    "updatedAt": "2026-05-21T15:22:47.383Z"
+  }
+]

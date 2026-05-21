@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Administração de Certificados</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <img src="/assets/logo.png" alt="Logo JOIA" class="topbar-logo" />
+      </div>
+      <button id="logoutButton" class="ghost hidden">Sair</button>
+    </header>
+
+    <main class="admin-shell">
+      <section id="loginCard" class="card narrow">
+        <p class="eyebrow">Área administrativa</p>
+        <h1>Entrar</h1>
+        <form id="loginForm" class="stack">
+          <label>
+            Usuário
+            <input name="username" required autocomplete="username" />
+          </label>
+          <label>
+            Senha
+            <input name="password" type="password" required autocomplete="current-password" />
+          </label>
+          <button class="button" type="submit">Entrar</button>
+        </form>
+      </section>
+
+      <section id="adminArea" class="hidden grid-layout">
+        <article class="card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Cadastro</p>
+              <h1 id="formTitle">Novo certificado</h1>
+            </div>
+            <button id="resetButton" class="ghost hidden" type="button">Cancelar edição</button>
+          </div>
+
+          <form id="certificateForm" class="stack">
+            <div class="two-columns">
+              <label>
+                Nome da pessoa
+                <input name="studentName" required placeholder="Ex.: Maria da Silva" />
+              </label>
+              <label>
+                Título do certificado
+                <input name="certificateTitle" required placeholder="Ex.: Banco de Dados" />
+              </label>
+            </div>
+
+            <div class="three-columns">
+              <label>
+                Data de emissão
+                <input name="issueDate" type="date" required />
+              </label>
+              <label>
+                Local
+                <input name="location" value="São Paulo" />
+              </label>
+              <label>
+                Nome do assinante
+                <input name="signerName" placeholder="Ex.: Wellington" />
+              </label>
+            </div>
+
+            <div class="content-box">
+              <div class="section-heading compact">
+                <h2>Conteúdos ministrados</h2>
+                <button id="addItemButton" class="ghost" type="button">Adicionar conteúdo</button>
+              </div>
+              <div id="itemsContainer" class="stack"></div>
+            </div>
+
+            <div class="form-actions">
+              <strong id="totalHours">Carga horária total: 0h</strong>
+              <button class="button" type="submit">Salvar certificado</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Emitidos</p>
+              <h1>Certificados</h1>
+            </div>
+          </div>
+          <div id="certificateList" class="certificate-list"></div>
+        </article>
+      </section>
+    </main>
+
+    <template id="itemTemplate">
+      <div class="item-row">
+        <input data-field="title" placeholder="Ex.: ETL" required />
+        <input data-field="duration" type="number" min="0.5" step="0.5" placeholder="Horas" required />
+        <button class="danger remove-item" type="button">Remover</button>
+      </div>
+    </template>
+
+    <script src="/admin.js"></script>
+  </body>
+</html>
